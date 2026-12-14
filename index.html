@@ -1,0 +1,1117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Aliza Anwar ✨ | From Rohail</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-deep: #06070d;
+      --bg-card: rgba(15, 18, 32, 0.78);
+      --gold: #f5c451;
+      --gold-soft: #ffe29a;
+      --rose: #ff4d8d;
+      --violet: #8b5cf6;
+      --cyan: #38bdf8;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-glow: rgba(245, 196, 81, 0.25);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: radial-gradient(circle at 20% 10%, #13162b 0%, #070811 45%, #04050a 100%);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Background Canvases */
+    #starCanvas, #fxCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    #starCanvas { z-index: 0; }
+    #fxCanvas { z-index: 40; }
+
+    /* Floating Balloons Layer */
+    .balloon-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+    .balloon {
+      position: absolute;
+      bottom: -140px;
+      width: 48px;
+      height: 60px;
+      border-radius: 50% 50% 50% 50% / 45% 45% 55% 55%;
+      opacity: 0.45;
+      filter: blur(0.3px);
+      animation: floatUp linear infinite;
+    }
+    .balloon::after {
+      content: '';
+      position: absolute;
+      bottom: -36px;
+      left: 50%;
+      width: 1px;
+      height: 36px;
+      background: rgba(255, 255, 255, 0.25);
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0) rotate(-4deg); opacity: 0; }
+      10% { opacity: 0.5; }
+      90% { opacity: 0.4; }
+      100% { transform: translateY(-120vh) rotate(6deg); opacity: 0; }
+    }
+
+    /* Floating Top Navbar */
+    nav {
+      position: fixed;
+      top: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 50;
+      background: rgba(10, 12, 24, 0.8);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      padding: 10px 22px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+      max-width: 95vw;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: 0.25s;
+    }
+    nav a:hover { color: var(--gold); }
+    .music-btn {
+      background: linear-gradient(135deg, var(--gold), #e09f24);
+      color: #090a10;
+      border: none;
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .music-btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 18px rgba(245, 196, 81, 0.6);
+    }
+
+    /* Main Content Wrapper */
+    main {
+      position: relative;
+      z-index: 10;
+    }
+
+    section {
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 96px 24px;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: 120px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: rgba(245, 196, 81, 0.12);
+      border: 1px solid rgba(245, 196, 81, 0.35);
+      color: var(--gold-soft);
+      font-size: 0.85rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+      animation: pulseGlow 3s infinite;
+    }
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 12px rgba(245, 196, 81, 0.15); }
+      50% { box-shadow: 0 0 26px rgba(245, 196, 81, 0.45); }
+    }
+    .hero-script {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(3rem, 7vw, 5.2rem);
+      color: var(--gold);
+      text-shadow: 0 0 30px rgba(245, 196, 81, 0.45);
+      line-height: 1.1;
+    }
+    .hero-name {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2.6rem, 6.5vw, 5.4rem);
+      font-weight: 800;
+      letter-spacing: 3px;
+      background: linear-gradient(90deg, #ffffff, #ffe29a, #ff7eb3, #ffffff);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: shimmerText 5s linear infinite;
+      margin: 8px 0 18px;
+    }
+    @keyframes shimmerText {
+      to { background-position: 200% center; }
+    }
+    .hero-sub {
+      max-width: 680px;
+      color: var(--text-muted);
+      font-size: 1.08rem;
+      line-height: 1.75;
+      margin-bottom: 34px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #f5c451, #ff4d8d);
+      color: #fff;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 10px 30px rgba(255, 77, 141, 0.35);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 35px rgba(245, 196, 81, 0.5);
+    }
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-main);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 14px 28px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.25s;
+    }
+    .btn-outline:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* Section Headers */
+    .section-head {
+      text-align: center;
+      margin-bottom: 54px;
+    }
+    .section-head span {
+      color: var(--rose);
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+    }
+    .section-head h2 {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.9rem, 4vw, 2.9rem);
+      margin-top: 8px;
+      color: #fff;
+    }
+    .section-head p {
+      color: var(--text-muted);
+      max-width: 620px;
+      margin: 12px auto 0;
+      line-height: 1.6;
+    }
+
+    /* Interactive Birthday Cake Section */
+    .cake-stage {
+      background: linear-gradient(145deg, rgba(19, 22, 42, 0.85), rgba(10, 12, 24, 0.92));
+      border: 1px solid var(--border-glow);
+      border-radius: 28px;
+      padding: 50px 24px;
+      text-align: center;
+      box-shadow: 0 25px 70px rgba(0, 0, 0, 0.65);
+      position: relative;
+      overflow: hidden;
+    }
+    .cake-wrapper {
+      position: relative;
+      width: 240px;
+      height: 210px;
+      margin: 20px auto 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-end;
+    }
+    .candles {
+      display: flex;
+      gap: 24px;
+      margin-bottom: -4px;
+      z-index: 3;
+    }
+    .candle {
+      width: 12px;
+      height: 44px;
+      background: repeating-linear-gradient(45deg, #fff, #fff 5px, #ff4d8d 5px, #ff4d8d 10px);
+      border-radius: 4px;
+      position: relative;
+    }
+    .flame {
+      position: absolute;
+      top: -22px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 14px;
+      height: 22px;
+      background: radial-gradient(circle at 50% 75%, #fff 10%, #ffea00 45%, #ff6a00 85%, transparent 100%);
+      border-radius: 50% 50% 35% 35%;
+      box-shadow: 0 0 18px #ffae00, 0 0 36px #ff4d8d;
+      animation: flicker 0.18s infinite alternate;
+      transition: opacity 0.4s, transform 0.4s;
+    }
+    .flame.blown {
+      opacity: 0;
+      transform: translateX(-50%) scale(0.1);
+    }
+    @keyframes flicker {
+      0% { transform: translateX(-50%) scale(1) rotate(-2deg); }
+      100% { transform: translateX(-50%) scale(1.08) rotate(2deg); }
+    }
+    .tier-top {
+      width: 140px;
+      height: 52px;
+      background: linear-gradient(180deg, #2b193d, #1b1029);
+      border: 2px solid var(--gold);
+      border-radius: 14px 14px 4px 4px;
+      position: relative;
+      box-shadow: inset 0 6px 12px rgba(245, 196, 81, 0.25);
+    }
+    .tier-bottom {
+      width: 205px;
+      height: 68px;
+      background: linear-gradient(180deg, #1f1430, #120b1f);
+      border: 2px solid var(--gold);
+      border-radius: 14px 14px 8px 8px;
+      position: relative;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
+    }
+    .cake-plate {
+      width: 245px;
+      height: 12px;
+      background: linear-gradient(90deg, #94a3b8, #f8fafc, #94a3b8);
+      border-radius: 999px;
+      margin-top: 2px;
+    }
+    .wish-reveal {
+      max-width: 680px;
+      margin: 26px auto 0;
+      padding: 22px;
+      border-radius: 18px;
+      background: rgba(245, 196, 81, 0.08);
+      border: 1px solid rgba(245, 196, 81, 0.35);
+      display: none;
+      animation: fadeSlideUp 0.7s ease forwards;
+    }
+    .wish-reveal.active { display: block; }
+
+    /* Solo Gallery Grid */
+    .solo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 22px;
+    }
+    .photo-card {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      background: #0d101d;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      aspect-ratio: 3 / 4;
+      cursor: pointer;
+      transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+    }
+    .photo-card:hover {
+      transform: translateY(-8px) scale(1.015);
+      border-color: var(--gold);
+      box-shadow: 0 18px 40px rgba(245, 196, 81, 0.22);
+    }
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .photo-card:hover img {
+      transform: scale(1.07);
+    }
+    .photo-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(6, 7, 13, 0.9) 0%, transparent 55%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 18px;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .photo-card:hover .photo-overlay { opacity: 1; }
+    .photo-overlay h4 {
+      color: var(--gold-soft);
+      font-size: 0.95rem;
+    }
+    .photo-overlay p {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      margin-top: 3px;
+    }
+
+    /* Memories Story Cards */
+    .memories-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 28px;
+    }
+    .memory-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+      transition: transform 0.35s ease, border-color 0.35s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .memory-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--rose);
+      box-shadow: 0 20px 45px rgba(255, 77, 141, 0.18);
+    }
+    .memory-img-wrap {
+      width: 100%;
+      height: 360px;
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+    }
+    .memory-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+    .memory-card:hover .memory-img-wrap img {
+      transform: scale(1.05);
+    }
+    .memory-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(6, 7, 13, 0.82);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .memory-body {
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .memory-body h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.35rem;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+    .memory-body p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      line-height: 1.65;
+    }
+
+    /* Video Reels Grid */
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 22px;
+    }
+    .video-card {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: transform 0.3s, border-color 0.3s;
+    }
+    .video-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--cyan);
+      box-shadow: 0 15px 35px rgba(56, 189, 248, 0.18);
+    }
+    .video-card video {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      background: #000;
+      display: block;
+    }
+    .video-info {
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .video-info h4 {
+      font-size: 0.95rem;
+      color: #fff;
+    }
+    .video-info span {
+      font-size: 0.75rem;
+      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    /* Quotes Grid */
+    .quotes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+    .quote-card {
+      background: linear-gradient(160deg, rgba(18, 22, 40, 0.85), rgba(10, 12, 22, 0.92));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 22px;
+      padding: 28px;
+      position: relative;
+      transition: transform 0.3s ease, border-color 0.3s ease;
+    }
+    .quote-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+    .quote-num {
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 8px;
+      display: block;
+    }
+    .quote-card h3 {
+      font-size: 1.18rem;
+      color: #fff;
+      margin-bottom: 12px;
+    }
+    .quote-card p {
+      color: #cbd5e1;
+      font-size: 0.95rem;
+      line-height: 1.75;
+      font-style: italic;
+    }
+    .quote-card.featured {
+      grid-column: 1 / -1;
+      background: linear-gradient(135deg, rgba(245, 196, 81, 0.14), rgba(255, 77, 141, 0.14), rgba(15, 18, 32, 0.95));
+      border: 1px solid rgba(245, 196, 81, 0.45);
+      text-align: center;
+      padding: 40px 28px;
+    }
+    .quote-card.featured h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.65rem;
+      color: var(--gold-soft);
+    }
+    .quote-card.featured p {
+      max-width: 780px;
+      margin: 0 auto;
+      font-size: 1.06rem;
+      color: #fff;
+    }
+    .signature {
+      margin-top: 20px;
+      font-family: 'Great Vibes', cursive;
+      font-size: 2rem;
+      color: var(--gold);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 40px 20px 60px;
+      color: var(--text-muted);
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      font-size: 0.9rem;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 4, 9, 0.94);
+      backdrop-filter: blur(10px);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-content {
+      max-width: 90vw;
+      max-height: 88vh;
+      text-align: center;
+      position: relative;
+    }
+    .lightbox-content img {
+      max-width: 100%;
+      max-height: 76vh;
+      border-radius: 18px;
+      border: 2px solid var(--gold);
+      box-shadow: 0 0 50px rgba(245, 196, 81, 0.3);
+    }
+    .lightbox-caption {
+      margin-top: 14px;
+      color: var(--gold-soft);
+      font-size: 1.05rem;
+    }
+    .lightbox-close {
+      position: fixed;
+      top: 22px;
+      right: 28px;
+      background: rgba(255, 255, 255, 0.12);
+      border: none;
+      color: #fff;
+      font-size: 1.6rem;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    /* Scroll Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <canvas id="starCanvas"></canvas>
+  <canvas id="fxCanvas"></canvas>
+  <div class="balloon-container" id="balloonContainer"></div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#cake">Make a Wish</a>
+    <a href="#spotlight">Aliza's Gallery</a>
+    <a href="#memories">Our Memories</a>
+    <a href="#reels">Video Reels</a>
+    <a href="#quotes">10 Wishes</a>
+    <button class="music-btn" id="musicToggle">🎵 Play Birthday Tune</button>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="badge">✨ Celebrating 4 Years of Friendship & Memories ✨</div>
+      <div class="hero-script">Happy Birthday</div>
+      <h1 class="hero-name">ALIZA ANWAR</h1>
+      <p class="hero-sub">
+        Four years of endless laughter, spontaneous plans, silly arguments, and unforgettable moments. 
+        Here is a little dark-sky universe of lights, memories, and heartfelt wishes crafted especially for you by <strong>Rohail</strong>.
+      </p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="launchFireworksBurst(6)">🎆 Launch Fireworks</button>
+        <a href="#cake" class="btn-outline">🎂 Blow the Candles</a>
+      </div>
+    </section>
+
+    <!-- Interactive Cake Section -->
+    <section id="cake" class="reveal">
+      <div class="section-head">
+        <span>Birthday Ritual</span>
+        <h2>Make a Wish, Aliza ✨</h2>
+        <p>Close your eyes, think of your biggest dream for this new year, and blow out the candles.</p>
+      </div>
+      <div class="cake-stage">
+        <div class="cake-wrapper">
+          <div class="candles">
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+          </div>
+          <div class="tier-top"></div>
+          <div class="tier-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <button class="btn-primary" id="blowBtn" onclick="blowCandles()">🕯️ Blow Out Candles & Celebrate</button>
+        <div class="wish-reveal" id="wishReveal">
+          <h3 style="color: var(--gold); font-family: 'Cinzel', serif; margin-bottom: 8px;">🎉 Happy Birthday Aliza Anwar! 🎉</h3>
+          <p style="color: #e2e8f0; line-height: 1.7;">
+            "May Allah always keep you happy, bless you with endless success, and fill your life with countless reasons to smile. 
+            May every dream you have turn into reality. You deserve all the happiness in the world." — <strong>Rohail</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- First Gallery: Solo Photos -->
+    <section id="spotlight" class="reveal">
+      <div class="section-head">
+        <span>First Gallery</span>
+        <h2>Aliza's Spotlight</h2>
+        <p>Grace, confidence, and smiles that light up every room — captured in your favourite solo moments.</p>
+      </div>
+      <div class="solo-grid" id="soloGrid"></div>
+    </section>
+
+    <!-- Second Gallery: Special Memories with Stories -->
+    <section id="memories" class="reveal">
+      <div class="section-head">
+        <span>Unforgettable Chapters</span>
+        <h2>Our Memories & Stories</h2>
+        <p>From concerts to Qawwali nights and crazy buddy hangouts — the stories behind our favourite pictures.</p>
+      </div>
+      <div class="memories-grid">
+        <div class="memory-card">
+          <div class="memory-img-wrap" onclick="openLightbox('images/memories/have_and_bilal_concert.png', 'Have and Bilal Concert — Loud music, bright lights, and an unforgettable night together.')">
+            <span class="memory-tag">Concert Night</span>
+            <img src="images/memories/have_and_bilal_concert.png" alt="Have and Bilal Concert">
+          </div>
+          <div class="memory-body">
+            <div>
+              <h3>Have and Bilal Concert</h3>
+              <p>Loud music, glowing stage lights, and matching the vibe of every song. One of those nights where time flew by and the energy was unmatched.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-img-wrap" onclick="openLightbox('images/memories/buddies_together.png', 'Buddies Together — Pure laughter, candid moments, and the best company.')">
+            <span class="memory-tag">Best Buddies</span>
+            <img src="images/memories/buddies_together.png" alt="Buddies Together">
+          </div>
+          <div class="memory-body">
+            <div>
+              <h3>Buddies Together</h3>
+              <p>No filters, no acting — just pure friendship, unexpected laughs, and the kind of comfort only true buddies share.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="memory-card">
+          <div class="memory-img-wrap" onclick="openLightbox('images/memories/first_umt_qawali_night.png', 'First UMT Qawali Night — Soulful melodies under the night sky.')">
+            <span class="memory-tag">UMT Chapter</span>
+            <img src="images/memories/first_umt_qawali_night.png" alt="First UMT Qawali Night">
+          </div>
+          <div class="memory-body">
+            <div>
+              <h3>First UMT Qawali Night</h3>
+              <p>Our very first UMT Qawwali Night — soulful kalaam, cold evening breeze, and memories from our university days that still bring an instant smile.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Reels Section -->
+    <section id="reels" class="reveal">
+      <div class="section-head">
+        <span>Motion Memories</span>
+        <h2>DHA Night Out & Bro Love Reels</h2>
+        <p>Click play on any reel to relive the late-night drives, laughter, and hangouts.</p>
+      </div>
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <!-- 10 Heartfelt Quotes Section -->
+    <section id="quotes" class="reveal">
+      <div class="section-head">
+        <span>From The Heart</span>
+        <h2>10 Birthday Notes For You</h2>
+        <p>Four years of memories, SAR & NASR days, and a bond that distance or busy routines can never fade.</p>
+      </div>
+      <div class="quotes-grid" id="quotesGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Crafted with ❤️, fireworks & 4 years of memories for <strong>Aliza Anwar</strong> — From <strong>Rohail</strong></p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button class="lightbox-close" onclick="closeLightbox(event)">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="Preview">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script>
+    // 1. Populate Solo Gallery (10 Photos)
+    const soloPhotos = [
+      { src: 'images/solo/solo_1.png', title: 'Elegance in Plum', sub: 'Aliza Anwar ✨' },
+      { src: 'images/solo/solo_2.png', title: 'Stairway Grace', sub: 'Timeless Style' },
+      { src: 'images/solo/solo_3.png', title: 'City Night Glow', sub: 'Vibrant & Bold' },
+      { src: 'images/solo/solo_4.png', title: 'Golden Hour Poise', sub: 'Rooftop Vibes' },
+      { src: 'images/solo/solo_5.png', title: 'Starry Evening Smile', sub: 'Pure Radiance' },
+      { src: 'images/solo/solo_6.png', title: 'Rose & Charm', sub: 'Unforgettable Look' },
+      { src: 'images/solo/solo_7.png', title: 'Festival Evening', sub: 'Effortless Class' },
+      { src: 'images/solo/solo_8.png', title: 'Blossoms & Sunshine', sub: 'Brightest Smile' },
+      { src: 'images/solo/solo_9.png', title: 'Bouquet & Lights', sub: 'Winter Magic' },
+      { src: 'images/solo/solo_10.png', title: 'Royal Night', sub: 'Graceful Always' }
+    ];
+
+    const soloGrid = document.getElementById('soloGrid');
+    soloPhotos.forEach((p, idx) => {
+      const card = document.createElement('div');
+      card.className = 'photo-card';
+      card.innerHTML = `
+        <img src="${p.src}" alt="${p.title}" loading="lazy">
+        <div class="photo-overlay">
+          <h4>${p.title}</h4>
+          <p>${p.sub}</p>
+        </div>
+      `;
+      card.onclick = () => openLightbox(p.src, `${p.title} — ${p.sub}`);
+      soloGrid.appendChild(card);
+    });
+
+    // 2. Populate Video Reels (8 Videos)
+    const videos = [
+      { src: 'videos/bro_love.mp4', title: 'Bro Love', tag: 'Special Clip' },
+      { src: 'videos/dha_night_out_1.mp4', title: 'DHA Night Out — Part 1', tag: 'Night Vibes' },
+      { src: 'videos/dha_night_out_2.mp4', title: 'DHA Night Out — Part 2', tag: 'Hangout' },
+      { src: 'videos/dha_night_out_3.mp4', title: 'DHA Night Out — Part 3', tag: 'Memories' },
+      { src: 'videos/dha_night_out_4.mp4', title: 'DHA Night Out — Part 4', tag: 'Candid' },
+      { src: 'videos/dha_night_out_5.mp4', title: 'DHA Night Out — Part 5', tag: 'Late Night' },
+      { src: 'videos/dha_night_out_6.mp4', title: 'DHA Night Out — Part 6', tag: 'Fun Times' },
+      { src: 'videos/dha_night_out_7.mp4', title: 'DHA Night Out — Part 7', tag: 'Finale' }
+    ];
+
+    const videoGrid = document.getElementById('videoGrid');
+    videos.forEach(v => {
+      const card = document.createElement('div');
+      card.className = 'video-card';
+      card.innerHTML = `
+        <video src="${v.src}" controls playsinline preload="metadata"></video>
+        <div class="video-info">
+          <h4>${v.title}</h4>
+          <span>${v.tag}</span>
+        </div>
+      `;
+      videoGrid.appendChild(card);
+    });
+
+    // 3. Populate 10 Heartfelt Quotes
+    const quotes = [
+      {
+        num: '01 / BIRTHDAY WISHES',
+        title: 'Birthday Wishes',
+        text: '"May Allah always keep you happy, bless you with endless success, and fill your life with countless reasons to smile. May every dream you have turn into reality. You deserve all the happiness in the world."'
+      },
+      {
+        num: '02 / THE BOND',
+        title: 'A Beautiful Friendship',
+        text: '"From day one, our vibes matched so naturally, and what started as a simple friendship slowly turned into one of the most beautiful bonds. I\'m truly grateful that life brought us together."'
+      },
+      {
+        num: '03 / MILESTONE',
+        title: 'Four Years of Memories',
+        text: '"Four years, countless memories, endless laughter, silly fights, shopping adventures, dinner plans, and unforgettable moments. We have shared so much together, and every little memory holds a special place in my heart."'
+      },
+      {
+        num: '04 / GOLDEN DAYS',
+        title: 'The Best Times Together',
+        text: '"Every moment we spent together was special. We laughed, enjoyed, argued, made memories, and created stories that we\'ll probably remember forever. Those were truly some of the best days."'
+      },
+      {
+        num: '05 / ALWAYS CONNECTED',
+        title: 'Distance Can\'t Change Friendship',
+        text: '"Life has become a little different now. You have your own busy routine, and I have mine. Maybe we don\'t spend as much time together as we used to, but distance and busy schedules can never change the place you hold in my heart."'
+      },
+      {
+        num: '06 / FOREVER BUDDY',
+        title: 'Always My Best Buddy',
+        text: '"No matter how far life takes us or how busy we become, you\'ll always remain my favourite buddy. Some friendships don\'t need daily conversations to stay special. Ours is one of them."'
+      },
+      {
+        num: '07 / SQUAD CHAPTERS',
+        title: 'SAR & NASR Memories',
+        text: '"From SAR to NASR, both groups have given us some unforgettable memories. The laughter, the gatherings, the fun, and all those crazy moments made our time together even more beautiful. Those days will always be special."'
+      },
+      {
+        num: '08 / GRATITUDE',
+        title: 'A Special Birthday Message',
+        text: '"On your special day, I just want you to know how much I value our friendship. Thank you for being part of so many beautiful memories. May Allah bless your journey with happiness, success, peace, and endless opportunities."'
+      },
+      {
+        num: '09 / PERMANENT CHAPTER',
+        title: 'Emotional Quote',
+        text: '"Some people enter our lives and quietly become a permanent part of our story. You are one of those people. No matter how much life changes, I\'ll always cherish the beautiful chapter we shared."'
+      },
+      {
+        num: '10 / FINAL BIRTHDAY WISH',
+        title: 'Happy Birthday, Aliza Anwar! ❤️',
+        text: '"Happy Birthday to my wonderful friend! Four years of friendship, thousands of memories, countless laughs, and a bond I\'ll always cherish. May this new chapter of your life be even more beautiful than you imagine. Stay blessed, stay happy, and keep shining. ❤️"',
+        featured: true
+      }
+    ];
+
+    const quotesGrid = document.getElementById('quotesGrid');
+    quotes.forEach(q => {
+      const card = document.createElement('div');
+      card.className = 'quote-card' + (q.featured ? ' featured' : '');
+      card.innerHTML = `
+        <span class="quote-num">${q.num}</span>
+        <h3>${q.title}</h3>
+        <p>${q.text}</p>
+        ${q.featured ? '<div class="signature">Warmest Wishes, Rohail ✨</div>' : ''}
+      `;
+      quotesGrid.appendChild(card);
+    });
+
+    // 4. Lightbox Functions
+    function openLightbox(src, caption) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption;
+      document.getElementById('lightbox').classList.add('open');
+    }
+    function closeLightbox(e) {
+      if (e.target.id === 'lightbox' || e.target.classList.contains('lightbox-close')) {
+        document.getElementById('lightbox').classList.remove('open');
+      }
+    }
+
+    // 5. Floating Balloons Generator
+    const balloonColors = ['#f5c451', '#ff4d8d', '#8b5cf6', '#38bdf8', '#fb7185'];
+    const balloonContainer = document.getElementById('balloonContainer');
+    for (let i = 0; i < 16; i++) {
+      const b = document.createElement('div');
+      b.className = 'balloon';
+      const color = balloonColors[i % balloonColors.length];
+      b.style.left = Math.random() * 96 + '%';
+      b.style.background = `radial-gradient(circle at 30% 30%, #fff, ${color})`;
+      b.style.animationDuration = (14 + Math.random() * 14) + 's';
+      b.style.animationDelay = (Math.random() * 12) + 's';
+      balloonContainer.appendChild(b);
+    }
+
+    // 6. Starfield Canvas
+    const starCanvas = document.getElementById('starCanvas');
+    const sCtx = starCanvas.getContext('2d');
+    let stars = [];
+    function initStars() {
+      starCanvas.width = window.innerWidth;
+      starCanvas.height = window.innerHeight;
+      stars = Array.from({ length: 160 }, () => ({
+        x: Math.random() * starCanvas.width,
+        y: Math.random() * starCanvas.height,
+        r: Math.random() * 1.7 + 0.3,
+        a: Math.random(),
+        d: (Math.random() * 0.02 + 0.005) * (Math.random() < 0.5 ? 1 : -1)
+      }));
+    }
+    function animateStars() {
+      sCtx.clearRect(0, 0, starCanvas.width, starCanvas.height);
+      stars.forEach(s => {
+        s.a += s.d;
+        if (s.a <= 0.1 || s.a >= 1) s.d *= -1;
+        sCtx.beginPath();
+        sCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        sCtx.fillStyle = `rgba(255, 244, 214, ${s.a})`;
+        sCtx.fill();
+      });
+      requestAnimationFrame(animateStars);
+    }
+    initStars();
+    animateStars();
+
+    // 7. Fireworks & Confetti Canvas
+    const fxCanvas = document.getElementById('fxCanvas');
+    const fCtx = fxCanvas.getContext('2d');
+    let particles = [];
+    function resizeFx() {
+      fxCanvas.width = window.innerWidth;
+      fxCanvas.height = window.innerHeight;
+    }
+    resizeFx();
+    window.addEventListener('resize', () => { initStars(); resizeFx(); });
+
+    function createExplosion(x, y) {
+      const palette = ['#f5c451', '#ff4d8d', '#38bdf8', '#a855f7', '#ffffff', '#fb923c'];
+      const color = palette[Math.floor(Math.random() * palette.length)];
+      for (let i = 0; i < 65; i++) {
+        const angle = (Math.PI * 2 * i) / 65 + (Math.random() - 0.5) * 0.2;
+        const speed = Math.random() * 5.5 + 1.8;
+        particles.push({
+          x, y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed,
+          alpha: 1,
+          color,
+          size: Math.random() * 2.8 + 1.2,
+          gravity: 0.06
+        });
+      }
+    }
+
+    function launchFireworksBurst(count = 5) {
+      for (let i = 0; i < count; i++) {
+        setTimeout(() => {
+          const x = window.innerWidth * (0.2 + Math.random() * 0.6);
+          const y = window.innerHeight * (0.15 + Math.random() * 0.4);
+          createExplosion(x, y);
+        }, i * 320);
+      }
+    }
+
+    function animateFx() {
+      fCtx.clearRect(0, 0, fxCanvas.width, fxCanvas.height);
+      particles = particles.filter(p => p.alpha > 0.02);
+      particles.forEach(p => {
+        p.x += p.vx;
+        p.y += p.vy;
+        p.vy += p.gravity;
+        p.vx *= 0.98;
+        p.alpha -= 0.014;
+        fCtx.globalAlpha = p.alpha;
+        fCtx.fillStyle = p.color;
+        fCtx.beginPath();
+        fCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+        fCtx.fill();
+      });
+      fCtx.globalAlpha = 1;
+      requestAnimationFrame(animateFx);
+    }
+    animateFx();
+
+    // Auto welcome fireworks on load
+    setTimeout(() => launchFireworksBurst(5), 700);
+
+    // 8. Blow Candles Interaction
+    function blowCandles() {
+      document.querySelectorAll('.flame').forEach(f => f.classList.add('blown'));
+      document.getElementById('wishReveal').classList.add('active');
+      document.getElementById('blowBtn').textContent = '✨ Wish Made! Relight Candles';
+      document.getElementById('blowBtn').onclick = relightCandles;
+      launchFireworksBurst(9);
+    }
+    function relightCandles() {
+      document.querySelectorAll('.flame').forEach(f => f.classList.remove('blown'));
+      document.getElementById('blowBtn').textContent = '🕯️ Blow Out Candles & Celebrate';
+      document.getElementById('blowBtn').onclick = blowCandles;
+    }
+
+    // 9. Soft Web Audio Happy Birthday Melody
+    let audioCtx = null;
+    let isPlaying = false;
+    let melodyTimer = null;
+    const notes = [
+      [261.63, 0.35], [261.63, 0.35], [293.66, 0.7], [261.63, 0.7], [349.23, 0.7], [329.63, 1.1],
+      [261.63, 0.35], [261.63, 0.35], [293.66, 0.7], [261.63, 0.7], [392.00, 0.7], [349.23, 1.1],
+      [261.63, 0.35], [261.63, 0.35], [523.25, 0.7], [440.00, 0.7], [349.23, 0.7], [329.63, 0.7], [293.66, 1.1],
+      [466.16, 0.35], [466.16, 0.35], [440.00, 0.7], [349.23, 0.7], [392.00, 0.7], [349.23, 1.3]
+    ];
+
+    function playMelodyLoop() {
+      if (!isPlaying) return;
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      let time = audioCtx.currentTime + 0.05;
+      notes.forEach(([freq, dur]) => {
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, time);
+        gain.gain.setValueAtTime(0.001, time);
+        gain.gain.exponentialRampToValueAtTime(0.08, time + 0.05);
+        gain.gain.exponentialRampToValueAtTime(0.0001, time + dur);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(time);
+        osc.stop(time + dur + 0.02);
+        time += dur + 0.06;
+      });
+      const totalMs = notes.reduce((acc, [, d]) => acc + (d + 0.06) * 1000, 0);
+      melodyTimer = setTimeout(playMelodyLoop, totalMs + 600);
+    }
+
+    document.getElementById('musicToggle').addEventListener('click', function () {
+      isPlaying = !isPlaying;
+      if (isPlaying) {
+        this.textContent = '⏸️ Pause Birthday Tune';
+        playMelodyLoop();
+      } else {
+        this.textContent = '🎵 Play Birthday Tune';
+        clearTimeout(melodyTimer);
+      }
+    });
+
+    // 10. Scroll Reveal Observer
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
